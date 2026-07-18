@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Trained models (Excluded so users train their own)
+models/
+
+# Temporary files
+*.log
